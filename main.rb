@@ -2,7 +2,6 @@ require 'sinatra'
 require 'sequel'
 require 'sequel/extensions/migration'
 require 'jwt'
-require 'dotenv/load'
 require 'json'
 
 # ===============================
